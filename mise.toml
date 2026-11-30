@@ -9,7 +9,7 @@ prek = "0.5.10"
 [hooks]
 postinstall = '''
 echo "Setting up git hooks"
-prek install --overwrite --hook-type pre-commit --hook-type commit-msg
+prek install --overwrite --prepare-hooks
 '''
 
 ##
