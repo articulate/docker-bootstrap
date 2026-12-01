@@ -3,8 +3,8 @@ idiomatic_version_file_enable_tools = ["go"]
 
 [tools]
 golangci-lint = "2.15.0"
-goreleaser = "2.19.0"
-prek = "0.5.10"
+goreleaser = "2.20.3"
+prek = "0.5.12"
 
 [hooks]
 postinstall = '''
