@@ -1,0 +1,30 @@
+#:schema https://www.schemastore.org/prek.json
+
+# commit-msg stays installed so --overwrite keeps managing the shim earlier setups put in existing clones; default_stages keeps the hooks below out of it.
+default_install_hook_types = ["pre-commit", "commit-msg"]
+default_stages = ["pre-commit"]
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  { id = "trailing-whitespace" },
+  { id = "end-of-file-fixer" },
+  { id = "check-added-large-files" },
+  { id = "check-merge-conflict" },
+  { id = "check-yaml" },
+  { id = "no-commit-to-branch" },
+]
+
+[[repos]]
+repo = "local"
+hooks = [
+  # mise exec selects the pinned version even when Git's PATH lacks mise shims.
+  { id = "golangci-lint", name = "golangci-lint", entry = "mise exec -- golangci-lint run --new-from-rev HEAD --fix", language = "system", types = ["go"], pass_filenames = false, require_serial = true },
+]
+
+[[repos]]
+repo = "https://github.com/syntaqx/git-hooks"
+rev = "v0.0.18"
+hooks = [
+  { id = "go-mod-tidy" },
+]
