@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.5.1](https://github.com/articulate/docker-bootstrap/compare/v5.5.0...v5.5.1) (2026-12-01)
+
+
+### Dependency Updates
+
+* update gomod dependencies ([#360](https://github.com/articulate/docker-bootstrap/issues/360)) ([c0ab82f](https://github.com/articulate/docker-bootstrap/commit/c0ab82f8325575c91919ef02058f37b33202c7a3))
+* update hashicorp ([#361](https://github.com/articulate/docker-bootstrap/issues/361)) ([3dbd7cf](https://github.com/articulate/docker-bootstrap/commit/3dbd7cfe24be30e8b3d8392e88f967d0c037129d))
+
 ## [5.5.0](https://github.com/articulate/docker-bootstrap/compare/v5.4.4...v5.5.0) (2026-11-05)
 
 
