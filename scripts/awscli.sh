@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-AWSCLI_VERSION="${AWSCLI_VERSION:-2.37.7}"
+AWSCLI_VERSION="${AWSCLI_VERSION:-2.44.11}"
 
 missing=""
 command -v curl >/dev/null || missing="${missing} curl"
