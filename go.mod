@@ -2,7 +2,7 @@ module github.com/articulate/docker-bootstrap
 
 go 1.26.10
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/hashicorp/consul/api v1.35.1
